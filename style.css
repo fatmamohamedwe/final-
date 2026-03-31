@@ -1,0 +1,282 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6f0;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 3rem;
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+.navbar .logo { color: #2E3A59; font-weight: bold; font-size: 1.8rem; }
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a { text-decoration: none; color: #2E3A59; font-weight: 500; transition: 0.3s; position: relative; }
+.nav-links a::after { content:""; display:block; width:0; height:2px; background:#FF6B6B; transition:0.3s; position:absolute; bottom:-4px; left:0; }
+.nav-links a:hover::after { width:100%; }
+.nav-links a:hover { color:#FF6B6B; }
+#darkModeBtn { background:#FF6B6B; color:white; border:none; padding:0.5rem 1rem; border-radius:5px; cursor:pointer; transition:0.3s; }
+#darkModeBtn:hover { background:#2E3A59; }
+
+/* Hero Section */
+.hero { text-align:center; padding:6rem 2rem; background:#e0f7fa; border-bottom: 1px solid #ddd; }
+.hero h1 { font-size:3rem; margin-bottom:1rem; }
+.hero p { font-size:1.2rem; line-height:1.6; max-width:700px; margin:0 auto; }
+
+/* Features */
+.features { display:flex; justify-content:space-around; padding:4rem 2rem; gap:2rem; }
+.feature { background:#ffffff; padding:2rem; border-radius:10px; flex:1; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s; }
+.feature:hover { transform: translateY(-10px); }
+
+/* Footer */
+footer { text-align:center; padding:2rem; background:#f1f1f1; }
+
+/* Dark Mode */
+body.dark-mode { background:#1e1e1e; color:#eee; }
+body.dark-mode .navbar { background:#2c2c2c; }
+body.dark-mode .nav-links a { color:#eee; }
+body.dark-mode #darkModeBtn { background:#555; }
+body.dark-mode #darkModeBtn:hover { background:#888; }
+body.dark-mode .hero { background:#333; }
+body.dark-mode .feature { background:#2c2c2c; box-shadow:0 4px 15px rgba(0,0,0,0.4); }
+body.dark-mode footer { background:#222; }
+body { margin:0; font-family:'Arial',sans-serif; background:#fff9f0; color:#333; transition:all 0.3s ease; }
+.navbar { position:sticky; top:0; display:flex; justify-content:space-between; padding:1rem 3rem; background:#fff; box-shadow:0 3px 10px rgba(0,0,0,0.1); z-index:1000; }
+.navbar .logo { font-weight:bold; color:#6a1b9a; font-size:1.8rem; }
+.nav-links { list-style:none; display:flex; gap:2rem; }
+.nav-links a { text-decoration:none; color:#6a1b9a; font-weight:500; transition:0.3s; position:relative; }
+.nav-links a::after { content:""; display:block; width:0; height:2px; background:#ba68c8; transition:0.3s; position:absolute; bottom:-4px; left:0; }
+.nav-links a:hover::after { width:100%; }
+.nav-links a:hover { color:#ba68c8; }
+#darkModeBtn { background:#ba68c8; color:white; border:none; padding:0.5rem 1rem; border-radius:5px; cursor:pointer; transition:0.3s; }
+#darkModeBtn:hover { background:#6a1b9a; }
+
+.about-hero { text-align:center; padding:6rem 2rem; background:#fce4ec; border-bottom:1px solid #ddd; }
+.about-hero h1 { font-size:3rem; margin-bottom:1rem; }
+.about-hero p { font-size:1.2rem; max-width:700px; margin:0 auto; line-height:1.6; }
+
+.team { display:flex; justify-content:space-around; padding:4rem 2rem; gap:2rem; }
+.member { background:#fff; padding:2rem; border-radius:10px; flex:1; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s; }
+.member:hover { transform: translateY(-10px); }
+
+footer { text-align:center; padding:2rem; background:#f1f1f1; }
+
+/* Dark Mode */
+body.dark-mode { background:#1f1f1f; color:#eee; }
+body.dark-mode .navbar { background:#2c2c2c; }
+body.dark-mode .nav-links a { color:#eee; }
+body.dark-mode #darkModeBtn { background:#555; }
+body.dark-mode #darkModeBtn:hover { background:#888; }
+body.dark-mode .about-hero { background:#333; }
+body.dark-mode .member { background:#2c2c2c; box-shadow:0 4px 15px rgba(0,0,0,0.4); }
+body.dark-mode footer { background:#222; }
+body { margin:0; font-family:sans-serif; background:#eef7f6; color:#333; transition:0.3s; }
+
+.navbar { display:flex; justify-content:space-between; padding:1rem 3rem; background:#fff; position:sticky; top:0; }
+.logo { color:#00897b; font-weight:bold; font-size:1.5rem; }
+.nav-links { display:flex; gap:20px; list-style:none; }
+.nav-links a { text-decoration:none; color:#00897b; }
+.nav-links a:hover { color:#004d40; }
+
+#darkModeBtn { background:#00897b; color:#fff; border:none; padding:8px; border-radius:5px; }
+
+.services-hero { text-align:center; padding:60px; background:#b2dfdb; }
+
+.services { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; padding:40px; }
+
+.service { background:#fff; padding:20px; border-radius:10px; transition:0.3s; }
+.service:hover { transform:scale(1.05); }
+
+footer { text-align:center; padding:20px; background:#ddd; }
+
+/* Dark */
+body.dark-mode { background:#1e1e1e; color:#eee; }
+body.dark-mode .service { background:#333; }
+body.dark-mode footer { background:#111; }
+body { margin:0; font-family:sans-serif; background:#f5f5ff; }
+
+.navbar { display:flex; justify-content:space-between; padding:1rem 3rem; background:#fff; position:sticky; top:0; }
+
+.logo { color:#3f51b5; font-weight:bold; }
+
+.nav-links { display:flex; gap:20px; list-style:none; }
+.nav-links a { text-decoration:none; color:#3f51b5; }
+
+.team-hero { text-align:center; padding:60px; background:#c5cae9; }
+
+.team { display:flex; justify-content:center; gap:20px; padding:40px; }
+
+.member {
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.member:hover { transform:translateY(-10px); }
+
+footer { text-align:center; padding:20px; background:#ddd; }
+
+/* Dark */
+body.dark-mode { background:#1e1e1e; color:#eee; }
+body.dark-mode .member { background:#333; }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f8fb; /* لون هادي */
+  color: #333;
+  transition: 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 3rem;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #2a6f97;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2a6f97;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #61a5c2;
+}
+
+/* Dark Mode Button */
+#darkModeBtn {
+  background: #2a6f97;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#darkModeBtn:hover {
+  background: #014f86;
+}
+
+/* Contact Section */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.contact form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #2a6f97;
+}
+
+/* Button */
+.contact button {
+  width: 100%;
+  padding: 12px;
+  background: #2a6f97;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background: #014f86;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #e9ecef;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+body.dark-mode .navbar {
+  background: #2c2c2c;
+}
+
+body.dark-mode .nav-links a {
+  color: #ddd;
+}
+
+body.dark-mode .contact form {
+  background: #2c2c2c;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+body.dark-mode footer {
+  background: #111;
+}
